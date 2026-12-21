@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+sspence_out/
+*.whl
+*.zip
+*.so
+
+# Local diffraction inputs and solver output
+*.expt
+*.refl
+*.HKL
+*.hkl
+*.cbf
+*.mrc
+*.npz
+*.mtz
+*.map
+*.ccp4
+*.cif
+*.pdb
